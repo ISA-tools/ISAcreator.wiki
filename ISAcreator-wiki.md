@@ -1,4 +1,4 @@
 * [[FAQ]]
-* How to build from source
+* [[How to build ISAcreator from source]]
 * Get involved and contribute
 * Future development ideas & brainstorms
