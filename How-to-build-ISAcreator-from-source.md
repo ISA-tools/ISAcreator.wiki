@@ -10,3 +10,5 @@ mvn clean assembly:assembly
 ```
 
 This command will also run the tests on the code. You can skip the tests by adding _-Dmaven.test.skip=true_ to the command. 
+
+This will create a _target_ directory which will contain the ISAcreator<version>-jar-with-dependencies.jar. This jar can be run simply by clicking it and is the package which we generally serve out to users.
