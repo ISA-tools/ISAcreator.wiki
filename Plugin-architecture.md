@@ -1,8 +1,7 @@
 Most of the ISA tools could/should get a Plugin mechanism. This will allow to modularize the code, or to combine tools into one, 
 and include custom functionality which is specific for an institute's local installation. 
 
-* A generic plugin could provide a beanshell, with full access to the ISA objects, 
-    so that a beanshell script could call external shell scripts, R code, ...
+* A generic plugin could provide a beanshell, with full access to the ISA objects, so that a beanshell script could call external shell scripts, R code, ...
 
 * A possible local script could check for an instrument type in an assay, and auto-fill 
   a number of derived values, compliant with local SOPs to reduce manual editing. On the other hand, providing 
