@@ -1,4 +1,4 @@
-The plugin environment currently implemented inside ISAcreator is based on the OSGi framework. Examples showing how to create these plugins will be added soon!
+**The plugin environment currently implemented inside ISAcreator is based on the OSGi framework. Examples showing how to create these plugins will be added soon!**
 
 Most of the ISA tools could/should get a Plugin mechanism. This will allow to modularize the code, or to combine tools into one, and include custom functionality which is specific for an institute's local installation. 
 
