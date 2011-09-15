@@ -1,5 +1,6 @@
-Most of the ISA tools could/should get a Plugin mechanism. This will allow to modularize the code, or to combine tools into one, 
-and include custom functionality which is specific for an institute's local installation. 
+The plugin environment currently implemented inside ISAcreator is based on the OSGi framework. Examples showing how to create these plugins will be added soon!
+
+Most of the ISA tools could/should get a Plugin mechanism. This will allow to modularize the code, or to combine tools into one, and include custom functionality which is specific for an institute's local installation. 
 
 * A generic plugin could provide a beanshell, with full access to the ISA objects, so that a beanshell script could call external shell scripts, R code, ...
 
