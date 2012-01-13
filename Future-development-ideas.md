@@ -11,7 +11,7 @@ _Submitted by:_ Steffen Neumann (IPB, Halle)
 
 _Driving developer:_ Eamonn Maguire (Oxford University) <mailto:eamonnmag@gmail.com>
 
-_Completed:_ **No**
+_Completed:_ **Initial version based on OSGi infrastructure is in version 1.5 of ISAcreator**
 
 
 **Visualisation of Experimental design**
