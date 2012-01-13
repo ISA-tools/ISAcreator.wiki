@@ -14,11 +14,12 @@ _Driving developer:_ Eamonn Maguire (Oxford University) <mailto:eamonnmag@gmail.
 _Completed:_ **Initial version based on OSGi infrastructure is in version 1.5 of ISAcreator**
 
 
+
 **Visualisation of Experimental design**
 
 _Submitted by:_ Philippe Rocca-Serra (Oxford University)
 
-_Driving developer:_ **Not yet delegated**
+_Driving developer:_ **Eamon Magiore**
 
 _Completed:_ **No**
     
