@@ -1,4 +1,11 @@
 The first step to using the ISAcreator API is to either include the ISAcreator jar in your class path or to import ISAcreator as a dependency.
+<pre>
+<dependency>
+    <groupId>org.isatools</groupId>
+    <artifactId>ISAcreator</artifactId>
+    <version>1.6.0</version>
+</dependency>
+</pre>
 
 ###Searching for publications from ISAcreator
 
