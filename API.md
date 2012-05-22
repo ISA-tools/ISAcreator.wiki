@@ -7,6 +7,16 @@ The first step to using the ISAcreator API is to either include the ISAcreator j
 </dependency>
 ```
 
+You should also include the ISA tools repository, which can be done through insertion of this fragment of XML.
+```XML
+<repositories>
+    <repository>
+        <id>oerc</id>
+        <url>http://frog.oerc.ox.ac.uk:8080/artifactory/repo/</url>
+    </repository>
+</repositories>
+```
+
 ###Searching for publications from ISAcreator
 
 Publication searching is provided by CiteXplore from the EBI. To call the publication searcher from ISAcreator, the following code will get you there. 
