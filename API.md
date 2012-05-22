@@ -8,7 +8,7 @@ The first step to using the ISAcreator API is to either include the ISAcreator j
 ```
 
 You should also include the ISA tools repository, which can be done through insertion of this fragment of XML.
-```XML
+```xml
 <repositories>
     <repository>
         <id>oerc</id>
