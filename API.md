@@ -51,6 +51,7 @@ public List<Ontology> getAllOntologies() {
 
 ###Using the NCBO Annotator from ISAcreator
 
+The following fragment of code will take a Set of Strings and find the ontology equivalents in BioPortal. The returned Map is a map from the _free text term_ to it's equivalents.
 ```java
 public  Map<String, Map<String, AnnotatorResult>> searchForMatches(Set<String> freeText) {
         AnnotatorSearchClient sc = new AnnotatorSearchClient();
