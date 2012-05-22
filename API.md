@@ -1,6 +1,6 @@
 The first step to using the ISAcreator API is to either include the ISAcreator jar in your class path or to import ISAcreator as a dependency.
 
-**Searching for publications from ISAcreator**
+###Searching for publications from ISAcreator
 
 Publication searching is provided by CiteXplore from the EBI. To call the publication searcher from ISAcreator, the following code will get you there. 
 
