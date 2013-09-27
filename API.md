@@ -18,6 +18,8 @@ You should also include the ISA tools repository, which can be done through inse
 ```
 
 ###Creating ISA-Tab programmatically from ISAcreator
+
+This code has been taken from one of our tests which you can see [here](https://github.com/ISA-tools/ISAcreator/blob/development/src/test/java/org/isatools/isacreator/io/ProgrammaticISATabCreationTest.java).
 ```java
 public void createISATabProgrammatically() {
 
@@ -59,6 +61,7 @@ public void createISATabProgrammatically() {
         fileOutput.saveISAFiles(true, investigation);
     }
 ```
+
 
 ###Searching for publications from ISAcreator
 
