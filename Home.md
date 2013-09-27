@@ -4,7 +4,7 @@ For user documentation on how to use the tool itself, you should consult the [us
 
 ***
 
-**Developing and Extending ISAcreator**
+**[Developing and Extending ISAcreator](wiki/How-to-build-ISAcreator-from-source)**
 
 **[ISAcreator API](wiki/API)**
 
