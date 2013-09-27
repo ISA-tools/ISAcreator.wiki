@@ -40,7 +40,7 @@ public void createISATabProgrammatically() {
 
         investigation.addContact(new InvestigationContact("maguire", "eamonn", "J", "eamonnmag@gmail.com", "", "", "", "Oxford University", ""));
         investigation.addPublication(new InvestigationPublication("64654", "doi", "E. Maguire", "", ""));
-        investigation.addPublication(new InvestigationPublication("634654", "doi", "P Rocca-Serra", "my favourite paper", ""));
+        investigation.addPublication(new InvestigationPublication("634654", "doi", "P Rocca-Serra", "", ""));
         investigation.setFileReference("ProgramData/i_investigation.txt");
 
         Study study = new Study("gis-1");
