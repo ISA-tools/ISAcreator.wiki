@@ -6,7 +6,7 @@ For user documentation on how to use the tool itself, you should consult the [us
 
 **Developing and Extending ISAcreator**
 
-**[ISAcreator API](API)**
+**[ISAcreator API](wiki/API)**
 
 **Get in touch**
 
