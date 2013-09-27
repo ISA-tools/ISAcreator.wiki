@@ -83,7 +83,7 @@ Publication searching is provided by CiteXplore from the EBI. To call the public
     }
 ```
 
-### Searching for Ontologies from from ISAcreator
+### Searching for Ontologies from ISAcreator
 
 **Get all ontologies from BioPortal**
 
