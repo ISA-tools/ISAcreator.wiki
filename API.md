@@ -34,8 +34,6 @@ public void createISATabProgrammatically() {
             }
         }
 
-        ISAcreator isaCreator = new ISAcreator(Mode.NORMAL_MODE, null, baseDir + ISAcreator.CONFIG_DIR);
-
         Investigation investigation = new Investigation("gis-investigation", "GIS investigation test");
 
         investigation.addContact(new InvestigationContact("maguire", "eamonn", "J", "eamonnmag@gmail.com", "", "", "", "Oxford University", ""));
@@ -89,7 +87,7 @@ Publication searching is provided by CiteXplore from the EBI. To call the public
 
 ```java
 public List<Ontology> getAllOntologies() {
-        BioPortalClient client = new BioPortalClient();
+        BioPortal4Client client = new BioPortal4Client();
 
         return client.getAllOntologies(true);
     }
