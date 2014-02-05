@@ -3,7 +3,7 @@ The first step to using the ISAcreator API is to either include the ISAcreator j
 <dependency>
     <groupId>org.isatools</groupId>
     <artifactId>ISAcreator</artifactId>
-    <version>1.7.2</version>
+    <version>1.7.5</version>
 </dependency>
 ```
 
