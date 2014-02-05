@@ -33,7 +33,7 @@ public void createISATabProgrammatically() {
                 e.printStackTrace();
             }
         }
-
+        ConfigurationManager.loadConfigurations("/path/to/my/configdir/");
         Investigation investigation = new Investigation("gis-investigation", "GIS investigation test");
 
         investigation.addContact(new InvestigationContact("maguire", "eamonn", "J", "eamonnmag@gmail.com", "", "", "", "Oxford University", ""));
