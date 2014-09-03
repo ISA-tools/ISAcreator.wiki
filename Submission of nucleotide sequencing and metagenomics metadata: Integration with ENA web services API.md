@@ -1,7 +1,20 @@
+# ENA Submission Tool
+
 Since version 1.7.8, ISAcreator supports submission of metadata to the [European Bioinformatics Institute](http://www.ebi.ac.uk/) (EBI) [European Nucleotide Archive](http://www.ebi.ac.uk/ena/) (ENA) and [Metagenomics portal](https://www.ebi.ac.uk/metagenomics/) (EMG).
 
+###1. Menu screen
+
+From the initial menu screen you can choose to create a new submission or update an existing one.
 ![Initial Menu Screen](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-32-52.png)
 
+###2. Choose Server
+
+You can choose from the test, development or production servers from ENA to give the freedom to test your upload before doing it for real. 
 ![Select server](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-13.png)
 
+###3. Enter login details and metadata
+
+Next you need to enter your login details for the ENA Dropbox. Instructions on how to create an account are available [here](https://www.ebi.ac.uk/ena/submit/sra/#registration).
+
+Finally, enter the SRA Centre Name, Broker Name and Lab Name. You need to contact ENA to get these details. 
 ![Enter details](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-27.png)
