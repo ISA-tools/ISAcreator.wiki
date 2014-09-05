@@ -2,20 +2,25 @@
 
 Since version 1.7.8, ISAcreator supports submission of metadata to the [European Bioinformatics Institute](http://www.ebi.ac.uk/) (EBI) [European Nucleotide Archive](http://www.ebi.ac.uk/ena/) (ENA) and [Metagenomics portal](https://www.ebi.ac.uk/metagenomics/) (EMG). This functionality relies on [ENA REST services](https://www.ebi.ac.uk/ena/about/training/sra_rest_tutorial) and requires the user to register an account (either through [ENA](https://www.ebi.ac.uk/ena/submit/sra/#registration) or [EMG](https://www.ebi.ac.uk/metagenomics/register)) and [upload the data files](http://www.ebi.ac.uk/ena/about/sra_data_upload) before the submission of the metadata.
 
+### Submit to ENA Menu
+ 
+The ISAcreator File menu now contains an option to Submit to ENA. Once you opened the ISA-Tab files of your sequencing experiment, you can use this option to validate, convert to SRA-xml and submit to the ENA repository.
+![ISAcreator File Menu](https://isatools.files.wordpress.com/2014/09/isacreator-filemenu-submittoena.png)
 
-###1. Menu screen
 
-From the initial menu screen you can choose to create a new submission or update an existing one.
+### Menu screen
+
+From the initial ENA submission screen you can choose to create a new submission or update an existing one.
 ![Initial Menu Screen](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-32-52.png)
 
-###2. Choose Server
+### Choose Server
 
-You can choose from the test, development or production servers from ENA to give the freedom to test your upload before doing it for real. 
+Then, you can choose from the test, development or production servers from ENA to give the freedom to test your upload before doing it for real. 
 ![Select server](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-13.png)
 
-###3. Enter login details and metadata
+### Enter login details and metadata
 
-Next you need to enter your login details for the ENA Dropbox. Instructions on how to create an account are available [here](https://www.ebi.ac.uk/ena/submit/sra/#registration).
+Next you need to enter your login details for the ENA Dropbox. Instructions on how to create an account for ENA are available [here](https://www.ebi.ac.uk/ena/submit/sra/#registration) and for EBI Metagenomics are available [here](https://www.ebi.ac.uk/metagenomics/register).
 
 Finally, enter the SRA Centre Name, Broker Name and Lab Name. You need to contact ENA to get these details. 
 ![Enter details](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-27.png)
