@@ -1,6 +1,7 @@
 # ENA Submission Tool
 
-Since version 1.7.8, ISAcreator supports submission of metadata to the [European Bioinformatics Institute](http://www.ebi.ac.uk/) (EBI) [European Nucleotide Archive](http://www.ebi.ac.uk/ena/) (ENA) and [Metagenomics portal](https://www.ebi.ac.uk/metagenomics/) (EMG).
+Since version 1.7.8, ISAcreator supports submission of metadata to the [European Bioinformatics Institute](http://www.ebi.ac.uk/) (EBI) [European Nucleotide Archive](http://www.ebi.ac.uk/ena/) (ENA) and [Metagenomics portal](https://www.ebi.ac.uk/metagenomics/) (EMG). This functionality relies on [ENA REST services](https://www.ebi.ac.uk/ena/about/training/sra_rest_tutorial) and requires the user to register an account (either through [ENA](https://www.ebi.ac.uk/ena/submit/sra/#registration) or [EMG](https://www.ebi.ac.uk/metagenomics/register)) and upload the raw data files before the submission of the metadata.
+
 
 ###1. Menu screen
 
