@@ -25,4 +25,4 @@ Next you need to enter your login details for the ENA Dropbox. Instructions on h
 Finally, you can enter the SRA Centre Name, Broker Name and Lab Name (if different from the ones declared in the ISA-Tab files). You need to contact ENA to get these details. 
 ![Enter details](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-27.png)
 
-When you press the Next button, the ISA-Tab files will be validated, converted to SRA-xml and submitted to ENA with the credentials provided.
+When you press the Next button, the ISA-Tab files will be validated, converted to SRA-xml and submitted to ENA with the credentials provided. As stated above, the data files have to be previously uploaded to the ENA Dropbox using one of the [data upload methods provided by ENA](http://www.ebi.ac.uk/ena/about/sra_data_upload).
