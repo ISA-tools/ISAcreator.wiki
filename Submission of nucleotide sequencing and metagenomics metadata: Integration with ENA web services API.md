@@ -22,5 +22,7 @@ Then, you can choose from the test, development or production servers from ENA t
 
 Next you need to enter your login details for the ENA Dropbox. Instructions on how to create an account for ENA are available [here](https://www.ebi.ac.uk/ena/submit/sra/#registration) and for EBI Metagenomics are available [here](https://www.ebi.ac.uk/metagenomics/register).
 
-Finally, enter the SRA Centre Name, Broker Name and Lab Name. You need to contact ENA to get these details. 
+Finally, you can enter the SRA Centre Name, Broker Name and Lab Name (if different from the ones declared in the ISA-Tab files). You need to contact ENA to get these details. 
 ![Enter details](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-27.png)
+
+When you press the Next button, the ISA-Tab files will be validated, converted to SRA-xml and submitted to ENA with the credentials provided.
