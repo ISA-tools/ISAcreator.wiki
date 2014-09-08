@@ -28,3 +28,11 @@ Finally, you can enter the SRA Centre Name, Broker Name and Lab Name (if differe
 ![Enter details](https://isatools.files.wordpress.com/2014/09/screen-shot-2014-09-03-at-18-33-27.png)
 
 When you press the Next button, the ISA-Tab files will be validated, converted to SRA-xml and submitted to ENA with the credentials provided. As stated above, the data files have to be previously uploaded to the ENA Dropbox using one of the [data upload methods provided by ENA](http://www.ebi.ac.uk/ena/about/sra_data_upload).
+
+If validation, conversion or submission fail, you will be notified with an error screen detailing the problem. For example, this screen shows a submission failure as the data files were not previously uploaded:
+
+![Submission Failure](https://isatools.files.wordpress.com/2014/09/ena-submission-error-data-files.png)
+
+If validation, conversion and submission are successful, you will see a screen with the accession numbers assigned at ENA for studies, experiments, runs and samples. See the example below.
+
+![Submission Success](https://isatools.files.wordpress.com/2014/09/ena-submission-success.png)
