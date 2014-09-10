@@ -36,3 +36,7 @@ If validation, conversion or submission fail, you will be notified with an error
 If validation, conversion and submission are successful, you will see a screen with the accession numbers assigned at ENA for studies, experiments, runs and samples. See the example below.
 
 ![Submission Success](https://isatools.files.wordpress.com/2014/09/ena-submission-success.png)
+
+## Video Tutorial
+
+[Here](https://www.dropbox.com/s/d1ebq0v80ylka5x/2014-09-08_10-09-01.mp4?dl=0) you can see a video tutorial about the ENA submission.
