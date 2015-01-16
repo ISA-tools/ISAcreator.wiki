@@ -15,3 +15,10 @@ To install oracle-java-jdk (debian):
 
 
 ***
+
+**Q: What is the purpose of the login procedure in ISAcreator?**
+
+**A:** The purpose of keeping a user profile through a login procedure is twofold:
+ 1) to handle multiple users on one machine; 
+ 2) to remember ontologies, factors, protocols, contacts added by a user so that one can easily access previously entered values when annotating ISATab files down the line.  
+
