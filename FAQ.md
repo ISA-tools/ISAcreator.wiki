@@ -22,3 +22,22 @@ To install oracle-java-jdk (debian):
  1) to handle multiple users on one machine; 
  2) to remember ontologies, factors, protocols, contacts added by a user so that one can easily access previously entered values when annotating ISATab files down the line.  
 
+***
+
+**Q: Is the profile information kept locally or is it transferred somewhere?**
+
+**A:**All the information is local and not transferred anywhere.
+
+***
+
+**Q:  If one upgrades from one version of the ISA tools to a newer one, can one preserve the login profile details? **
+The profile details are stored in the profiles.sup file, where SUP stands for Secure User Profile. The creation of this file depends on the Java version the ISAcreator was compiled with. Therefore, if a new version of ISAcreator tried to open this SUP object, it would not be successful because the versions clash (e.g. Java 1.5 over Java 1.6). This might be an issue for older versions but it should not be an issue now.
+
+***
+
+**Q: Is there a password recovery procedure for ISAcreator?**
+
+**A:**Not at the moment.
+
+***
+
