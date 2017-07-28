@@ -1,1 +1,1 @@
-Created by [the ISA-tools team](http://isa-tools.org/support.html).
+Created by the [ISA-tools team](http://isa-tools.org/team/).
