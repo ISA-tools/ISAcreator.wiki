@@ -21,4 +21,4 @@ These people currently contribute to the ISAcreator project:
 
 **Please note that ISAcreator is in Low Maintenance development mode. This means that fixes will be dealt with where possible, but no new features or significant updates are planned at this time. Please see the [Python ISA-API](https://github.com/ISA-tools/ISA-API) project for ISA tooling in active development.**
 
-You can contribute to **ISAcreator** devleopment - fork the code, and contribute via GitHub issues and pull requests!
+You can contribute to **ISAcreator** devleopment - fork the code, and contribute via GitHub [issues](https://github.com/ISA-tools/ISAcreator/issues) and [pull requests](https://github.com/ISA-tools/ISAcreator/pulls)!
