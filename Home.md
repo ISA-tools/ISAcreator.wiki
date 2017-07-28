@@ -1,15 +1,24 @@
-This wiki is meant to form the basis of the technical information required to develop on top of ISAcreator, manipulate it and make use of ISAcreator's API. 
+### External links
+- [Website](http://isa-tools.org/)
+- [User Docs (not maintained)](http://isatab.sourceforge.net/isahelp/) | [Issues](https://github.com/ISA-tools/ISAcreator/issues) | [ISAcreator API](wiki/API)
+- [Python ISA-API](https://github.com/ISA-tools/ISA-API) | [ISA Specs](http://isa-specs.readthedocs.io)
 
-For user documentation on how to use the tool itself, you should consult the [user help document](http://isacreator.readthedocs.org/en/latest/index.html).
+### For Users
+- [Frequently Asked Questions](wiki/FAQ)
+- [ENA Submission Tool](wiki/ENASubmissionTool)
 
-***
+### For Developers
+- [Build ISAcreator from source](wiki/How-to-build-ISAcreator-from-source)
+- [Plug-in architecture](Plugin-architecture)
+- [Testing](/pydata/pandas/wiki/Testing)
 
-**[ISAcreator FAQ](wiki/FAQ)**
 
-**[Developing and Extending ISAcreator](wiki/How-to-build-ISAcreator-from-source)**
+These people currently contribute to the ISAcreator project:
 
-**[ISAcreator API](wiki/API)**
+- David Johnson, *University of Oxford*, http://github.com/djcomlab
+- Alejandra Gonzalez-Beltran, *University of Oxford*, http://github.com/agbeltran
+- ISA Team (isatools@googlegroups.com)
 
-**Get in touch**
+**Please note that ISAcreator is in Low Maintenance development mode. This means that fixes will be dealt with where possible, but no new features or significant updates are planned at this time. Please see the [Python ISA-API](https://github.com/ISA-tools/ISA-API) project for ISA tooling in active development. **
 
-ISAcreator is developed by the ISA team, based at the University of Oxford. If you need any additional help, please [contact us](mailto:isatools@googlegroups.com).
+You can contribute to **ISAcreator** devleopment - fork the code, and contribute via GitHub issues and pull requests!
