@@ -19,6 +19,6 @@ These people currently contribute to the ISAcreator project:
 - Alejandra Gonzalez-Beltran, *University of Oxford*, http://github.com/agbeltran
 - ISA Team (isatools@googlegroups.com)
 
-**Please note that ISAcreator is in Low Maintenance development mode. This means that fixes will be dealt with where possible, but no new features or significant updates are planned at this time. Please see the [Python ISA-API](https://github.com/ISA-tools/ISA-API) project for ISA tooling in active development. **
+**Please note that ISAcreator is in Low Maintenance development mode. This means that fixes will be dealt with where possible, but no new features or significant updates are planned at this time. Please see the [Python ISA-API](https://github.com/ISA-tools/ISA-API) project for ISA tooling in active development.**
 
 You can contribute to **ISAcreator** devleopment - fork the code, and contribute via GitHub issues and pull requests!
