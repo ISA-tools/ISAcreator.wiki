@@ -10,7 +10,7 @@
 ### For Developers
 - [Build ISAcreator from source](wiki/How-to-build-ISAcreator-from-source)
 - [Plug-in architecture](wiki/Plugin-architecture)
-- [Testing (stub)](wiki/Home)
+- [Testing](wiki/Home)
 - [Contributing (stub)](wiki/Home)
 - [ISAcreator Development FAQ (stub)](wiki/Home)
 
