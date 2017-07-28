@@ -5,7 +5,7 @@
 
 ### For Users
 - [Frequently Asked Questions](wiki/FAQ)
-- [ENA Submission Tool](wiki/ENASubmissionTool)
+- [ENA Submission Tool](wiki/ENA-Submission-Tool)
 
 ### For Developers
 - [Build ISAcreator from source](wiki/How-to-build-ISAcreator-from-source)
