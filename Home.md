@@ -15,8 +15,8 @@
 
 These people currently contribute to the ISAcreator project:
 
-- David Johnson, *University of Oxford*, http://github.com/djcomlab
-- Alejandra Gonzalez-Beltran, *University of Oxford*, http://github.com/agbeltran
+- [djcomlab](http://github.com/djcomlab): David Johnson, *University of Oxford*
+- [agbeltran](http://github.com/agbeltran): Alejandra Gonzalez-Beltran, *University of Oxford*
 - ISA Team (isatools@googlegroups.com)
 
 **Please note that ISAcreator is in Low Maintenance development mode. This means that fixes will be dealt with where possible, but no new features or significant updates are planned at this time. Please see the [Python ISA-API](https://github.com/ISA-tools/ISA-API) project for ISA tooling in active development.**
